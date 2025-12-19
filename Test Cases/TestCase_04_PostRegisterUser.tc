@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TestCase_04_PostRegisterUser</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>62aa98ce-c9a0-4d77-9d4c-0b2cb71f2c6a</testCaseGuid>
+</TestCaseEntity>
